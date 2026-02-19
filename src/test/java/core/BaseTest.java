@@ -31,7 +31,7 @@ public class BaseTest{
 
     }
 
-    @AfterEach
+   @AfterEach
     public void print(TestInfo testInfo) throws IOException {
 
         String nomeTeste = testInfo.getTestMethod().get().getName();

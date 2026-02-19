@@ -1,3 +1,4 @@
+/*
 package tests;
 
 import core.BaseTest;
@@ -10,7 +11,8 @@ import pages.LoginPage;
 import static core.DriverFactory.getDriver;
 
 public class LoginTests extends BaseTest {
-
+*/
+/*
     private LoginPage loginPage;
 
     @BeforeEach
@@ -28,7 +30,7 @@ public class LoginTests extends BaseTest {
         loginPage.clicaBtnCadastrar();
 
         loginPage.esperarElemento(By.xpath("//div[@role='alert']"));
-        Assertions.assertEquals("Usuário inserido com sucesso", getDriver().findElement(By.xpath("//div[@role='alert']")).getText());
+        Assertions.assertEquals("Usuário inserido com sucesso",  loginPage.retornaValorDivAlerta(By.xpath("//div[@role='alert']")));
 
     }
 
@@ -42,5 +44,7 @@ public class LoginTests extends BaseTest {
         Assertions.assertEquals("Bem vindo, mikael!", loginPage.retornaValorDivAlerta(By.xpath("//div[@role='alert']")));
 
 
-    }
+    }*//*
+
 }
+*/

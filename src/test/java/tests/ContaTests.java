@@ -5,7 +5,6 @@ import org.junit.jupiter.api.*;
 import org.openqa.selenium.By;
 import pages.ContasPage;
 import pages.MovimentacaoPage;
-import pages.ResumoMensalPage;
 
 import static core.DriverFactory.getDriver;
 
